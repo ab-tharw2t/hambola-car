@@ -1,8 +1,8 @@
 {
-  "version": "8.7",
-  "versionCode": 70,
-  "apk": "apk/HambolaCar-8.7.apk",
-  "size": 3654823,
-  "sha256": "00d24eedb73803fec8caa6895569aa29e9101ee1b1b0a89263e33c7b4269be7c",
-  "date": "2026-11-09"
+  "version": "10.1",
+  "versionCode": 84,
+  "apk": "apk/HambolaCar-10.1.apk",
+  "size": 3794820,
+  "sha256": "764a054e7db4c4c3e225c952acfe6699151f96118f1079253daa65c2b0938c4c",
+  "date": "2026-12-23"
 }
